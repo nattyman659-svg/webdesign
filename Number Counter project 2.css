@@ -1,7 +1,8 @@
 body {
-    background-color: #0f172a;
-    padding:40px;
-
+    background: linear-gradient(to bottom, #E1D4C2, #BEB5A9, #A78D78, #6E473B, #291C0E);
+    min-height: 100vh;
+    margin: 0;
+    padding: 40px;
 }
 
 
@@ -101,4 +102,24 @@ transform: scale(0.95);
 #minusButton:hover:active {
   background-color: #0284c7;
 transform: scale(0.95);
+}
+.container {
+    background-color: #291C0E;
+    color: #E1D4C2;
+}
+
+.header,
+#countedNo {
+    color: #E1D4C2;
+}
+
+#addButton, #resetButton, #minusButton {
+    background-color: #6E473B;
+    color: #E1D4C2;
+    border: none;
+}
+
+#addButton:hover, #resetButton:hover, #minusButton:hover {
+    background-color: #A78D78;
+    color: #291C0E;
 }
