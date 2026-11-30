@@ -44,6 +44,7 @@ height: auto;
   background-color: #0f172a;
 transition: background-color 0.2s ease, transform 0.15s ease;
   cursor: pointer;
+  margin-right: 3px;
 }
 
 
@@ -67,6 +68,7 @@ transform: scale(0.95);
   background-color: #0f172a;
 transition: background-color 0.2s ease, transform 0.15s ease;
   cursor: pointer;
+  margin: 0 2px;
 }
 
 
@@ -88,6 +90,7 @@ transform: scale(0.95);
   box-shadow: inset;
   color: #f8fafc;
   background-color: #0f172a;
+  margin-left: 3px;
 
 
 }
